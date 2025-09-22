@@ -1,0 +1,134 @@
+.tristeza {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+  background-color: rgb(155, 178, 255);
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form button {
+  border-radius: 30px;
+  background-color: #006ae4;
+  height: 40px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  color: wheat;
+  font-size: 14px;
+}
+
+form button:hover {
+  opacity: 0.8;
+}
+
+form input {
+  border: 1px solid #53a3ff;
+  border-radius: 30px;
+  height: 40px;
+  padding-left: 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+.auth-links {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: -10px;
+  color: #001b69;
+  padding: 0 5px;
+}
+
+.auth-links span {
+  cursor: pointer;
+}
+
+.auth-links span:hover {
+  text-decoration: underline;
+}
+
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  background-color: #afd4ff;
+  margin: 10px;
+  padding: 10px;
+  width: 400px;
+  border-radius: 10px;
+}
+
+.card p {
+  color: rgb(8, 8, 8);
+  font-weight: bolder;
+  margin: 5px 0;
+}
+
+.card span {
+  font-weight: normal;
+}
+
+.card button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.card button:hover {
+  opacity: 0.8;
+}
+
+.card img {
+  width: 40px;
+  height: 40px;
+}
+
+.footer-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #f0f0f0;
+  padding: 30px;
+  flex-wrap: wrap;
+  border-top: 4px solid #0055aa;
+}
+
+.footer-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.footer-card h3 {
+  background-color: #add8f5;
+  border-radius: 5px;
+  padding: 5px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.footer-card p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
